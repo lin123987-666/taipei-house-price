@@ -1,0 +1,6 @@
+gradio
+numpy<2
+pandas
+plotly
+scikit-learn
+lime
